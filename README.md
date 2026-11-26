@@ -31,7 +31,7 @@ Everything here is **manual by design**. There is no dotfile manager, no symlink
 
 ### Desktop
 
-A clean workspace with the transparent Waybar on top, dwindle layout, and soft window shadows.
+A clean workspace with the transparent Waybar on top and the active wallpaper.
 
 ![Clean desktop with Waybar](assets/01-desktop.png)
 
