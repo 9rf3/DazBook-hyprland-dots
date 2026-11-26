@@ -1,0 +1,127 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", "JetBrainsMonoNL Nerd Font", monospace;
+    font-weight: 700;
+    font-size: 14px;
+    color: #e0def4;
+}
+
+window#waybar {
+    background: #141221;
+    border-radius: 0;
+    margin: 0px;
+    padding: 0px 0px;
+}
+
+/* WORKSPACES */
+
+#workspaces button {
+    padding: 2px 4px;
+    margin: 1px 2px;
+    border-radius: 0;
+    background: transparent;
+    color: #5b4950;
+    font-size: 18px;
+}
+
+/* active workspace */
+#workspaces button.active {
+    border-bottom: 2px solid #BC0202;
+
+}
+
+/* hover */
+#workspaces button:hover {
+    background: #1e1e1e;
+}
+
+/* urgent */
+/* #workspaces button.urgent {
+    background: #5b4950;
+} */
+
+/* #mpris {
+    font-weight: 700;
+    padding: 0 4px;
+} */
+
+/* RIGHT SIDE STATES */
+
+#battery.warning {
+    background: rgba(246, 193, 119, 0.15);
+    padding: 1px 4px;
+}
+
+#battery.critical {
+    background: rgba(235, 111, 146, 0.18);
+    padding: 1px 4px;
+}
+
+#wireplumber.muted {
+    opacity: 0.6;
+}
+
+/* BLUETOOTH */
+
+#custom-bluetooth {
+    padding: 0 7px;
+    font-size: 16px;
+}
+
+#custom-bluetooth.off {
+    color: #5b4950;
+}
+
+#custom-bluetooth.on {
+    color: #e0def4;
+}
+
+#custom-bluetooth.connected {
+    color: #BC0202;
+}
+
+#custom-bluetooth.pairing {
+    color: #f6c177;
+}
+
+#custom-bluetooth.error {
+    color: #eb6f92;
+}
+
+/* WI-FI */
+
+#custom-wifi {
+    padding: 0 7px;
+    font-size: 16px;
+}
+
+#custom-wifi.off {
+    color: #5b4950;
+}
+
+#custom-wifi.on {
+    color: #e0def4;
+}
+
+#custom-wifi.connected {
+    color: #BC0202;
+}
+
+#custom-wifi.error {
+    color: #eb6f92;
+}
+
+/*  TOOLTIP  */
+
+/* tooltip {
+    background: #111111;
+    border: 1px solid #333333;
+}
+
+tooltip label {
+    color: #e0def4;
+    font-size: 11px;
+} */
+
+#custom-launcher {
+    font-size: 19px;
+}

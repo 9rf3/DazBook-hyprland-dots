@@ -1,0 +1,21 @@
+# Editor / OS clutter
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Runtime state & secrets
+*.log
+.env
+.env.*
+secrets.*
+*.key
+*.pem
+
+# Local user data (do not commit personal photos or caches)
+Pictures/user.jpg
+.cache/

@@ -1,0 +1,93 @@
+{
+  "layer": "top",
+  "position": "top",
+  "spacing": 6,
+  "height": 2,
+  "margin-top": 0,
+  "margin-left": 0,
+  "margin-right": 0,
+
+  "modules-left": ["hyprland/workspaces","custom/tab"],
+  "modules-right": [
+    "tray",
+    "mpris",
+    "custom/bluetooth",
+    "wireplumber",
+    "backlight",
+    "custom/wifi",
+    "battery",
+    "clock",
+  ],
+  "custom/tab": {
+  "format": "[D]",
+  "on-click": "rofi -show drun"
+},
+  "custom/bluetooth": {
+    "exec": "python3 ~/.config/waybar/quick_settings.py --module bluetooth",
+    "interval": 3,
+    "return-type": "json",
+    "format": "{text}",
+    "tooltip": true,
+    "on-click": "qs -c hyprcontrol ipc call hyprcontrol toggleBluetooth"
+  },
+  "custom/wifi": {
+    "exec": "python3 ~/.config/waybar/quick_settings.py --module wifi",
+    "interval": 3,
+    "return-type": "json",
+    "format": "{text}",
+    "tooltip": true,
+    "on-click": "qs -c hyprcontrol ipc call hyprcontrol toggleWifi"
+  },
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "sort-by-number": true
+  },
+
+  "mpris": {
+    "format": "⏸️ {artist} - {title}",
+    "format-paused": "Dazaibook [btw] ",
+    "max-length": 37,
+    "tooltip": true
+  },
+
+  "tray": {
+    "icon-size": 16,
+    "spacing": 6
+  },
+
+  "wireplumber": {
+    "scroll-step": 5,
+    "format": "{icon} {volume}%",
+    "format-muted": "󰝟",
+    "on-click": "qs -c hyprcontrol ipc call hyprcontrol toggleAudio",
+    "format-icons": {
+      "default": ["󰕿", "󰖀", "󰕾"],
+      "headphones": "󰋋",
+      "headset": "󰋎"
+    }
+  },
+
+  "backlight": {
+    "device": "intel_backlight",
+    "format": " {icon} {percent}% ",
+    "format-icons": ["󰃞", "󰃟", "󰃠"],
+    "on-click": "qs -c hyprcontrol ipc call hyprcontrol toggleBrightness"
+  },
+
+  "battery": {
+    "states": { "warning": 30, "critical": 15 },
+    "format": "{icon} {capacity}% ",
+    "format-charging": "󰂄 {capacity}% ",
+    "format-plugged": "󱟦 {capacity}% ",
+    "format-full": "󰁹 {capacity}% ",
+    "format-icons": [
+      "󰂎", "󰁺", "󰁻", "󰁼", "󰁽",
+      "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"
+    ]
+  },
+
+  "clock": {
+    "format": "{:%m-%d-%Y %H:%M} "
+  }
+}
